@@ -15,4 +15,4 @@ This Android app demonstrates user authentication using modern Android developme
 ---
 
 ### 👩‍💻 Author
-Developed by [Your Name]
+Developed by [Raj patel]
