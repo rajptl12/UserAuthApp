@@ -1,0 +1,73 @@
+References:
+
+Jetpack Compose Documentation: [https://developer.android.com/jetpack/compose](https://developer.android.com/jetpack/compose)
+Android Developers Guide: [https://developer.android.com/guide](https://developer.android.com/guide)
+Class lecture notes and examples
+
+1. Project Overview
+
+1. Login Screen – Enter username and password to log in. Includes a Sign Up button for new users.
+2. Sign Up Screen – Register a new account with username, password, and confirm password. Clear input or navigate back to login.
+3. Welcome Screen (main activity file) – Displays a personalized greeting after a successful login and a logout button.
+
+I also uses Jetpack Compose** with Material3 design, and includes bonus animations for better UI experience.
+
+2.Features
+
+Login Screen
+
+1.Login button is disabled until a user signs up.
+2.Validates credentials before logging in.
+3.Navigate to Sign Up screen.
+4.Shows an error message if login fails.
+
+Sign Up Screen
+
+1.Prevents empty username/password fields.
+2.Confirms password matches before accepting.
+3.Clear input button and navigation back to login.
+
+Welcome Screen (main activity)
+
+ 1.Shows “🎉 Welcome, [username]! 🎉” message.
+ 2.Animated Logout button.
+ 3. Gradient background for modern look.
+
+Bonus Enhancements
+
+1.Smooth slide + fade screen transitions.
+2.Animated username text.
+3.Button press animations.
+
+3. Key Files
+
+MainActivity.kt – Handles screen navigation and animations. Contains WelcomeScreen() and AnimatedButton().
+LoginScreen.kt – Login inputs and buttons.
+SignUpScreen.kt – Sign-up form with validation and navigation.
+AuthViewModel.kt – Stores user credentials and manages state.
+UserAuthAppTheme.kt – Theme and color definitions.
+
+4. Dependencies (build.gradle.kts)
+
+```kotlin
+implementation("androidx.core:core-ktx:1.12.0")
+implementation("androidx.activity:activity-compose:1.9.0")
+implementation(platform("androidx.compose:compose-bom:2025.10.00"))
+implementation("androidx.compose.ui:ui")
+implementation("androidx.compose.ui:ui-graphics")
+implementation("androidx.compose.ui:ui-tooling-preview")
+implementation("androidx.compose.material3:material3")
+implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2")
+```
+
+Kotlin >= 1.8
+Compile SDK 36, Min SDK 24
+Jetpack Compose + Material3
+
+
+5. How to Build & Run
+
+1. Open project in Android Studio.
+2. sync Gradle
+3. Run on emulator or physical device.
+
